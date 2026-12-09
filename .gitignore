@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.keypair
+*keypair*.json
+makefun-keypair.json
+wallet.json
+transcripts*.tar.gz
+.DS_Store
+output/
